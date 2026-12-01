@@ -3,7 +3,7 @@
   python tools/build.py
 
 文言は tools/content.py。画像は tools/import_assets.py で取り込み済みの assets/ を参照する。
-フォントの元ファイルはゲームのリポジトリから読む (環境変数 BURGER、既定 C:/Users/knoza/burger)。
+フォントの元ファイルはゲームのリポジトリから読む (環境変数 BURGER、既定 ~/burger)。
 """
 import html
 import json
@@ -21,7 +21,7 @@ APP = "5161560"
 DEMO_APP = "5194060"
 # Next Fest 2026 年 10 月版の終了 (10/26 10:00 PT)。この時刻を過ぎたらページ内の小さなスクリプトが「Steam Next Fest」の札を消す
 FEST_UNTIL = "2026-10-26T17:00:00Z"
-BURGER = os.environ.get("BURGER", "C:/Users/knoza/burger")
+BURGER = os.environ.get("BURGER", os.path.expanduser("~/burger").replace(os.sep, "/"))
 MAIL = "nozworks2027@gmail.com"
 LASTMOD = "2026-09-14"
 
