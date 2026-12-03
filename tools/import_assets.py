@@ -13,7 +13,7 @@ import sys
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BURGER = os.environ.get("BURGER", "C:/Users/knoza/burger")
+BURGER = os.environ.get("BURGER", os.path.expanduser("~/burger").replace(os.sep, "/"))
 FORCE = "--force" in sys.argv
 
 # サイトの接頭辞 → (Steam の言語名, スクショの接頭辞)

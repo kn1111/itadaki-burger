@@ -29,7 +29,7 @@ Steam ストアの対応言語に合わせた 10 言語。
 2. 見た目を直す: `style.css` (全言語共通)、HTML の骨組みは `tools/build.py` の `render()`
 3. 生成する: `python tools/build.py`
    - 全ページ・sitemap.xml を書き出し、ページで使っている字だけで見出しフォントを作り直す
-   - フォントの元ファイルはゲームのリポジトリから読む (環境変数 `BURGER`、既定 `C:/Users/knoza/burger`)。
+   - フォントの元ファイルはゲームのリポジトリから読む (環境変数 `BURGER`、既定は隣のフォルダの `burger`)。
      中韓のフォントは大きいので数分かかる
 4. commit して push
 
